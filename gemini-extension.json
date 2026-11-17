@@ -1,0 +1,12 @@
+{
+  "name": "pdfluent",
+  "version": "0.1.0",
+  "description": "Read, search and fill local PDFs from Gemini CLI. Markdown, text, tables, positioned blocks, metadata and form fields. Runs on your machine over stdio.",
+  "mcpServers": {
+    "pdfluent": {
+      "command": "uvx",
+      "args": ["pdfluent-mcp", "--root", "${workspacePath}"]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
