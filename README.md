@@ -18,4 +18,4 @@ Restart Gemini CLI, then ask it about a PDF in the folder you started it in. The
 
 ## Licence
 
-This extension is MIT. The `pdfluent-mcp` server it starts is AGPL-3.0-only or under a commercial licence; see https://github.com/pdfluent/pdfluent-mcp.
+This extension is MIT. The `pdfluent-mcp` server it starts is MIT, and so is the PDFluent SDK from 1.6.0; see https://github.com/pdfluent/pdfluent-mcp.
